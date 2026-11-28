@@ -6,7 +6,7 @@ const OLLAMA_CONFIG = {
   model: "llama3.2",
   cloudModel: "llama3.2",
   timeoutMs: 40000,
-  apiKey: "14964e627c284557a81c1f8b13d592b4.NDuF9hKdXz3k6YShifbCYJ1Z"
+  apiKey: ""
 };
 
 const OFFTOPIC_EN = "I can help with information related to ITDA Paderu, ASR District, tribal welfare, education, health, tourism, livelihoods, government programmes and other information available on this website.";
